@@ -1,10 +1,4 @@
 
----
-
-### 2. RightsLocker
-*This README emphasizes your focus on security, PII handling, and complex system architecture.*
-
-```markdown
 # 🔒 RightsLocker
 
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://www.java.com/)
